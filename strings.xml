@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Open Jarvis</string>
+    <string name="service_description">Lets Open Jarvis read the screen and open apps, tap buttons and type text when you give it a command.</string>
+</resources>
